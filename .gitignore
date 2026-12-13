@@ -1,0 +1,19 @@
+﻿# Python & Environment
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Terraform (never commit secrets, state, or heavy provider binaries)
+**/.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

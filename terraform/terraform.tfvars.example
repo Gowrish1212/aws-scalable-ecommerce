@@ -1,0 +1,6 @@
+﻿aws_region       = "ap-south-1"
+project_name     = "cloudkart"
+ecr_image_uri    = "<YOUR_ACCOUNT_ID>.dkr.ecr.ap-south-1.amazonaws.com/cloudkart-web:latest"
+db_password      = "CHANGE_ME_STRONG_PASSWORD"
+flask_secret_key = "CHANGE_ME_FLASK_SECRET"
+s3_bucket_name   = "cloudkart-assets-<YOUR_ACCOUNT_ID>"
